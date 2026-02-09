@@ -1856,6 +1856,4 @@ def print_gpu_usage():
 **Current Version:** 1.0.0
 
 ---
-"""
 
-print(readme_content)
